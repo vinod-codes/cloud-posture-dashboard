@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0" y="0" width="1200" height="800" fill="#f4f6f8"/>
+  <!-- Top bar -->
+  <rect x="0" y="0" width="1200" height="56" fill="#ffffff"/>
+  <rect x="0" y="55" width="1200" height="1" fill="#d9dee3"/>
+  <text x="24" y="35" font-size="18" font-weight="bold" fill="#1f2937">Cloud Posture</text>
+  <text x="1020" y="35" font-size="13" fill="#6b7280">12 accounts</text>
+  <circle cx="1120" cy="28" r="14" fill="#2563eb"/>
+  <text x="1120" y="32" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">P</text>
+  <text x="1142" y="33" font-size="13" fill="#374151">Priya</text>
+  <!-- Left nav -->
+  <rect x="0" y="56" width="180" height="744" fill="#ffffff"/>
+  <rect x="179" y="56" width="1" height="744" fill="#d9dee3"/>
+  <text x="24" y="101" font-size="14" fill="#4b5563">Overview</text>
+  <text x="24" y="141" font-size="14" fill="#4b5563">Findings</text>
+  <rect x="12" y="160" width="156" height="32" rx="6" fill="#dbeafe"/>
+  <text x="24" y="181" font-size="14" font-weight="bold" fill="#1d4ed8">Triage</text>
+  <text x="24" y="221" font-size="14" fill="#4b5563">Accounts</text>
+  <text x="24" y="261" font-size="14" fill="#4b5563">Settings</text>
+  <!-- Title -->
+  <text x="204" y="98" font-size="20" font-weight="bold" fill="#1f2937">Triage — this week</text>
+  <text x="204" y="120" font-size="13" fill="#6b7280">Priority is set by the system: severity × blast radius.</text>
+  <!-- Column: New -->
+  <text x="204" y="164" font-size="14" font-weight="bold" fill="#1f2937">New (3)</text>
+  <rect x="204" y="176" width="228" height="84" rx="8" fill="#ffffff" stroke="#d9dee3"/>
+  <circle cx="224" cy="198" r="6" fill="#dc2626"/>
+  <text x="240" y="202" font-size="13" font-weight="bold" fill="#1f2937">S3 bucket public</text>
+  <text x="224" y="226" font-size="12" fill="#6b7280">prod-payments</text>
+  <text x="224" y="246" font-size="12" fill="#6b7280">Unassigned</text>
+  <rect x="204" y="268" width="228" height="84" rx="8" fill="#ffffff" stroke="#d9dee3"/>
+  <circle cx="224" cy="290" r="6" fill="#dc2626"/>
+  <text x="240" y="294" font-size="13" font-weight="bold" fill="#1f2937">Security group open</text>
+  <text x="224" y="318" font-size="12" fill="#6b7280">prod-api</text>
+  <text x="224" y="338" font-size="12" fill="#6b7280">Unassigned</text>
+  <rect x="204" y="360" width="228" height="84" rx="8" fill="#ffffff" stroke="#d9dee3"/>
+  <circle cx="224" cy="382" r="6" fill="#ea580c"/>
+  <text x="240" y="386" font-size="13" font-weight="bold" fill="#1f2937">IAM unused permissions</text>
+  <text x="224" y="410" font-size="12" fill="#6b7280">staging-app</text>
+  <text x="224" y="430" font-size="12" fill="#6b7280">Unassigned</text>
+  <!-- Column: Assigned -->
+  <text x="452" y="164" font-size="14" font-weight="bold" fill="#1f2937">Assigned (2)</text>
+  <rect x="452" y="176" width="228" height="84" rx="8" fill="#ffffff" stroke="#d9dee3"/>
+  <circle cx="472" cy="198" r="6" fill="#ea580c"/>
+  <text x="488" y="202" font-size="13" font-weight="bold" fill="#1f2937">Root account no MFA</text>
+  <text x="472" y="226" font-size="12" fill="#6b7280">prod-main</text>
+  <text x="472" y="246" font-size="12" fill="#6b7280">Priya</text>
+  <rect x="452" y="268" width="228" height="84" rx="8" fill="#ffffff" stroke="#d9dee3"/>
+  <circle cx="472" cy="290" r="6" fill="#d97706"/>
+  <text x="488" y="294" font-size="13" font-weight="bold" fill="#1f2937">Unencrypted EBS snapshot</text>
+  <text x="472" y="318" font-size="12" fill="#6b7280">prod-data</text>
+  <text x="472" y="338" font-size="12" fill="#6b7280">Arjun</text>
+  <!-- Column: Fixing -->
+  <text x="700" y="164" font-size="14" font-weight="bold" fill="#1f2937">Fixing (2)</text>
+  <rect x="700" y="176" width="228" height="84" rx="8" fill="#eef2ff" stroke="#2563eb"/>
+  <circle cx="720" cy="198" r="6" fill="#ea580c"/>
+  <text x="736" y="202" font-size="13" font-weight="bold" fill="#1f2937">RDS not encrypted</text>
+  <text x="720" y="226" font-size="12" fill="#6b7280">prod-data</text>
+  <text x="720" y="246" font-size="12" fill="#6b7280">Meera</text>
+  <rect x="700" y="268" width="228" height="84" rx="8" fill="#ffffff" stroke="#d9dee3"/>
+  <circle cx="720" cy="290" r="6" fill="#d97706"/>
+  <text x="736" y="294" font-size="13" font-weight="bold" fill="#1f2937">CloudTrail logging off</text>
+  <text x="720" y="318" font-size="12" fill="#6b7280">staging-app</text>
+  <text x="720" y="338" font-size="12" fill="#6b7280">Priya</text>
+  <!-- Column: Verified -->
+  <text x="948" y="164" font-size="14" font-weight="bold" fill="#1f2937">Verified (4)</text>
+  <rect x="948" y="176" width="228" height="84" rx="8" fill="#ffffff" stroke="#d9dee3"/>
+  <circle cx="968" cy="198" r="6" fill="#ea580c"/>
+  <text x="984" y="202" font-size="13" font-weight="bold" fill="#1f2937">Public ECR image</text>
+  <text x="968" y="226" font-size="12" fill="#6b7280">prod-api</text>
+  <text x="968" y="246" font-size="12" fill="#6b7280">Meera · verified</text>
+  <rect x="948" y="268" width="228" height="84" rx="8" fill="#ffffff" stroke="#d9dee3"/>
+  <circle cx="968" cy="290" r="6" fill="#d97706"/>
+  <text x="984" y="294" font-size="13" font-weight="bold" fill="#1f2937">Old access keys</text>
+  <text x="968" y="318" font-size="12" fill="#6b7280">prod-main</text>
+  <text x="968" y="338" font-size="12" fill="#6b7280">Arjun · verified</text>
+  <rect x="948" y="360" width="228" height="84" rx="8" fill="#ffffff" stroke="#d9dee3"/>
+  <circle cx="968" cy="382" r="6" fill="#2563eb"/>
+  <text x="984" y="386" font-size="13" font-weight="bold" fill="#1f2937">S3 versioning off</text>
+  <text x="968" y="410" font-size="12" fill="#6b7280">dev-sandbox</text>
+  <text x="968" y="430" font-size="12" fill="#6b7280">Priya · verified</text>
+  <rect x="948" y="452" width="228" height="84" rx="8" fill="#ffffff" stroke="#d9dee3"/>
+  <circle cx="968" cy="474" r="6" fill="#d97706"/>
+  <text x="984" y="478" font-size="13" font-weight="bold" fill="#1f2937">Open port 22</text>
+  <text x="968" y="502" font-size="12" fill="#6b7280">staging-app</text>
+  <text x="968" y="522" font-size="12" fill="#6b7280">Meera · verified</text>
+  <!-- Selected strip -->
+  <rect x="204" y="556" width="972" height="44" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="224" y="584" font-size="13" fill="#1e3a5f">Selected: RDS database not encrypted — Assigned to Meera · Priority High (set by the system) · Due 5 Dec · Next step: verify by re-scan.</text>
+  <!-- Annotations -->
+  <rect x="204" y="616" width="972" height="156" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="224" y="644" font-size="14" font-weight="bold" fill="#1e40af">Notes</text>
+  <circle cx="232" cy="668" r="9" fill="#2563eb"/>
+  <text x="232" y="672" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="250" y="672" font-size="13" fill="#1e3a5f">Priority is set by the system, not by gut feel.</text>
+  <circle cx="232" cy="694" r="9" fill="#2563eb"/>
+  <text x="232" y="698" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="250" y="698" font-size="13" fill="#1e3a5f">The verify step re-scans, so “fixed” is proven, not assumed.</text>
+  <circle cx="232" cy="720" r="9" fill="#2563eb"/>
+  <text x="232" y="724" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="250" y="724" font-size="13" fill="#1e3a5f">Status is visible on the overview, so nothing is lost.</text>
+</svg>
